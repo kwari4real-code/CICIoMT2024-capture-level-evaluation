@@ -1,0 +1,14 @@
+{
+  "title": "Capture-level evaluation of intrusion detectors on CICIoMT2024: code, split definitions and results",
+  "upload_type": "software",
+  "description": "Code, split definitions and results for the article 'Impact of Data Splitting Strategies and Capture-Level Data Leakage on Performance Overestimation in Machine Learning-Based Intrusion Detection for IoMT Networks' (Discover Artificial Intelligence, under review). The repository contains the eight-cell notebook, the file-to-class mapping, the sampled row indices, the split indices for every seed, all result tables and the figures.",
+  "creators": [
+    {"name": "Kwari, Mustapha Ismail", "affiliation": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology"},
+    {"name": "Rajkumar, N.", "affiliation": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology"},
+    {"name": "Selvarathi, C.", "affiliation": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology"},
+    {"name": "Jiru, Mideksa Tola", "affiliation": "Arsi University"}
+  ],
+  "license": "MIT",
+  "keywords": ["Internet of Medical Things", "intrusion detection", "data leakage", "evaluation methodology", "grouped cross-validation", "shortcut learning", "CICIoMT2024", "machine learning"],
+  "version": "1.0.0"
+}
