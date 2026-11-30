@@ -1,3 +1,4 @@
+https://doi.org/10.5281/zenodo.24692462
 # Capture-level evaluation of intrusion detectors on CICIoMT2024
 
 Code, split definitions and results for the article
