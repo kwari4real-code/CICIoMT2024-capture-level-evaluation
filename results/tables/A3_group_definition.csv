@@ -1,0 +1,20 @@
+label6,label_fine,train_captures,test_captures,group_unit
+Benign,Benign,1,1,5 contiguous segments per capture
+DDoS,TCP_IP-DDoS-ICMP,8,2,capture
+DDoS,TCP_IP-DDoS-SYN,4,1,capture
+DDoS,TCP_IP-DDoS-TCP,4,1,capture
+DDoS,TCP_IP-DDoS-UDP,8,2,capture
+DoS,TCP_IP-DoS-ICMP,4,1,capture
+DoS,TCP_IP-DoS-SYN,4,1,capture
+DoS,TCP_IP-DoS-TCP,4,1,capture
+DoS,TCP_IP-DoS-UDP,4,1,capture
+MQTT,MQTT-DDoS-Connect_Flood,1,1,5 contiguous segments per capture
+MQTT,MQTT-DDoS-Publish_Flood,1,1,5 contiguous segments per capture
+MQTT,MQTT-DoS-Connect_Flood,1,1,5 contiguous segments per capture
+MQTT,MQTT-DoS-Publish_Flood,1,1,5 contiguous segments per capture
+MQTT,MQTT-Malformed_Data,1,1,5 contiguous segments per capture
+Recon,Recon-OS_Scan,1,1,5 contiguous segments per capture
+Recon,Recon-Ping_Sweep,1,1,5 contiguous segments per capture
+Recon,Recon-Port_Scan,1,1,5 contiguous segments per capture
+Recon,Recon-VulScan,1,1,5 contiguous segments per capture
+Spoofing,ARP_Spoofing,1,1,5 contiguous segments per capture

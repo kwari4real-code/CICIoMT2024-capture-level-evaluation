@@ -1,0 +1,7 @@
+label6,test,train
+Benign,1,1
+DDoS,6,24
+DoS,4,16
+MQTT,5,5
+Recon,4,4
+Spoofing,1,1

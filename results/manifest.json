@@ -1,0 +1,310 @@
+{
+  "run": "rev01",
+  "created_utc": "2026-11-29T00:41:24.085253+00:00",
+  "config": {
+    "PROJECT": "C1R_CICIoMT2024_split_audit_revision",
+    "RUN_NAME": "rev01",
+    "DATA_ROOT": "/content/drive/MyDrive/IoMT_IDPS/data/CICIoMT2024/CSV",
+    "OUT_ROOT": "/content/drive/MyDrive/IoMT_IDPS/runs/C1R",
+    "LEVELS": {
+      "cap5k": 5000,
+      "cap20k": 20000,
+      "full": null
+    },
+    "MAIN_LEVEL": "cap5k",
+    "SEEDS": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "S4_SEEDS": [
+      0,
+      1,
+      2
+    ],
+    "SENS_SEEDS": [
+      0,
+      1,
+      2
+    ],
+    "MAIN_MODELS": [
+      "Rule",
+      "LinearSVM",
+      "CatBoost",
+      "MLP",
+      "FTTransformer",
+      "TCN",
+      "CNNBiLSTM",
+      "CatBoostLag"
+    ],
+    "SENS_MODELS": [
+      "CatBoost",
+      "MLP",
+      "TCN"
+    ],
+    "MAIN_SPLITS": [
+      "S1",
+      "S2N",
+      "S3",
+      "S4R",
+      "S4G",
+      "S5"
+    ],
+    "S2_MODELS": [
+      "CatBoost",
+      "MLP",
+      "LinearSVM"
+    ],
+    "SENS_SPLITS": [
+      "S1",
+      "S3",
+      "S4R",
+      "S4G"
+    ],
+    "S3TAIL_MODELS": [
+      "CatBoost",
+      "TCN"
+    ],
+    "TEST_FRAC": 0.3,
+    "VAL_FRAC": 0.15,
+    "TEMPORAL_TRAIN_FRAC": 0.7,
+    "N_FOLDS": 5,
+    "N_SEGMENTS": 5,
+    "NEAR_DECIMALS": [
+      1,
+      2,
+      3
+    ],
+    "NEAR_MAIN": 2,
+    "SEQ_LEN": 8,
+    "WINDOW_MODE": "capture",
+    "N_TRIALS": 10,
+    "MAX_EPOCHS": 30,
+    "PATIENCE": 5,
+    "TUNE_SEED": 0,
+    "CATBOOST_ITERS": 1500,
+    "FULL_MAX_EPOCHS": 15,
+    "TIMING_FEATURES": [
+      "IAT",
+      "Rate",
+      "Srate",
+      "Drate"
+    ],
+    "N_BOOT": 2000,
+    "ALPHA": 0.05
+  },
+  "fingerprint": "c4155bbf5e08f8b5",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cu130",
+    "catboost": "1.2.10",
+    "imblearn": "0.14.2",
+    "matplotlib": "3.10.0",
+    "pyarrow": "23.0.1"
+  },
+  "features": [
+    "Header_Length",
+    "Protocol Type",
+    "Duration",
+    "Rate",
+    "Srate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "fin_count",
+    "rst_count",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "Telnet",
+    "SMTP",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "IPv",
+    "LLC",
+    "Tot sum",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "Tot size",
+    "IAT",
+    "Number",
+    "Magnitue",
+    "Radius",
+    "Covariance",
+    "Variance",
+    "Weight"
+  ],
+  "classes": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "MQTT",
+    "Recon",
+    "Spoofing"
+  ],
+  "attack_types": [
+    "Benign",
+    "ARP_Spoofing",
+    "MQTT-DDoS-Connect_Flood",
+    "MQTT-DDoS-Publish_Flood",
+    "MQTT-DoS-Connect_Flood",
+    "MQTT-DoS-Publish_Flood",
+    "MQTT-Malformed_Data",
+    "Recon-OS_Scan",
+    "Recon-Ping_Sweep",
+    "Recon-Port_Scan",
+    "Recon-VulScan",
+    "TCP_IP-DDoS-ICMP",
+    "TCP_IP-DDoS-SYN",
+    "TCP_IP-DDoS-TCP",
+    "TCP_IP-DDoS-UDP",
+    "TCP_IP-DoS-ICMP",
+    "TCP_IP-DoS-SYN",
+    "TCP_IP-DoS-TCP",
+    "TCP_IP-DoS-UDP"
+  ],
+  "hyperparameters": {
+    "grouped": {
+      "Rule": {},
+      "LinearSVM": {
+        "C": 33.112717851920934
+      },
+      "CatBoost": {
+        "depth": 6,
+        "lr": 0.0660612409279258,
+        "l2": 1.277129224708101
+      },
+      "MLP": {
+        "lr": 0.0017349412382064054,
+        "wd": 7.441082862961033e-06,
+        "batch": 512,
+        "drop": 0.0030829026891979303,
+        "layers": 2,
+        "width": 256
+      },
+      "FTTransformer": {
+        "lr": 0.0005446232453389242,
+        "wd": 1.053963764543133e-05,
+        "batch": 2048,
+        "drop": 0.1317289662421531,
+        "d": 32,
+        "layers": 3,
+        "heads": 4
+      },
+      "TCN": {
+        "lr": 0.0006516870482680088,
+        "wd": 4.635899859531372e-06,
+        "batch": 1024,
+        "drop": 0.0009406744436396663,
+        "ch": 64,
+        "levels": 3,
+        "k": 2
+      },
+      "CNNBiLSTM": {
+        "lr": 0.00031537004837163426,
+        "wd": 1.0906421726773929e-06,
+        "batch": 512,
+        "drop": 0.22083307858563375,
+        "ch": 64,
+        "hid": 128
+      },
+      "CatBoostLag": {
+        "depth": 6,
+        "lr": 0.17385018556353043,
+        "l2": 1.1863816287848903
+      }
+    },
+    "random_S1": {
+      "CatBoost": {
+        "depth": 8,
+        "lr": 0.15872875000989464,
+        "l2": 2.334243436471282
+      },
+      "TCN": {
+        "lr": 0.0023566483554161837,
+        "wd": 2.67206595121626e-05,
+        "batch": 512,
+        "drop": 0.019999567330742474,
+        "ch": 64,
+        "levels": 4,
+        "k": 3
+      }
+    }
+  },
+  "outputs": {
+    "config.json": "a964c09ed10e55c19213d7df42f24951fadf99341369849eafc3bf591ef15f9d",
+    "C1R_all_tables.xlsx": "2d4fc87db08e49bba089b474ad6c92d9e73474a4a9e0e35e66bfd68842856e4a",
+    "tables/A1_file_inventory_by_level.csv": "2acca4156fca2c02289c67b52020ea46cbba760ddc68683fb96198ff1d23ab21",
+    "tables/A2_split_sizes.csv": "bf4f4b39203faab6d32bf9e4fe528bf6299f90c2fc129be8141da68067db2932",
+    "tables/A3_group_definition.csv": "6c2060732030e043c0e0b7636330e6c3bf3c3a8db52c32654c7c7a3c809e2f08",
+    "tables/B1_duplicate_audit_levels_rounding.csv": "716851cf9c40691c4066250dde274dd8c31014c20c315317c402ba26d68dc2c9",
+    "tables/B2_label_conflict_groups.csv": "20eb676e8e50242e0c862b5243741462545f6a89b9c20ea1015b46089c2d34c3",
+    "tables/B3_duplicates_by_class_level.csv": "f94d71ab0de7cf012142b42e1e5986e59198a2ce4aaaa6ac3b13366bdb78f366",
+    "tables/B4_class_distribution_by_level.csv": "4dbae3f2d269e900f1f019784bba53ef083ebe57868f41ffee5ece2b63207d85",
+    "tables/B5_grouped_adversarial_validation.csv": "7eec0222c30ed2a1a5496f7e02765e2c7e7a89658da18a87ded3e9e79a5dbeb2",
+    "tables/B6_single_feature_macroF1.csv": "755bc241b0b4f03408b2f18d4bc9639f638664bb7da15cba26c36758975d3e28",
+    "tables/B8_per_capture_medians_IAT_Rate_Weight.csv": "0cb9858ba73c6a4d2b84fb77ea8b5b6f98c87f266a72c1fc06b783095dc6df27",
+    "tables/C1_all_runs.csv": "aa0e1e14a95fc70d780fa15a9a66578a0651a2904f5bea87483a30fde97466e3",
+    "tables/A4b_selected_hyperparameters.json": "03dac109862313d998bdb15171292962b790f8a45b7f32a1bb0a94b06e80af13",
+    "tables/B7_permutation_importance.csv": "617cdf3726e1dc0f7b887d5329ced46fde59dbe4a6c7a068dd12f359d3f9cb69",
+    "tables/A4_hyperparameter_search.csv": "0d6a0947d46549f14a3042b50b69e3f5587a69e5de1c437079ae45817bd0dc6c",
+    "tables/A5_device_per_run.csv": "79c10272453775288d1cdc5e776b857fc1d007028b1ba0ffa5e2d507ead61ccc",
+    "tables/T1_main_all_metrics_mean_sd.csv": "d1eefb9d315c0b86d96a11d87ffb6cf62fd5967d7b4978aaaecf807174ff7966",
+    "tables/T1b_epochs_params.csv": "ad48054f1a523f2fd29ccc6903fc0623cfcb02cd6284fcfbd167dd3acfcdd874",
+    "tables/T2_gaps_cluster_bootstrap.csv": "313184abe78a4ea400dc948a234562ad2f2d83ed00ac197217bc4a01a6107ea3",
+    "tables/T3_per_test_capture_S3.csv": "867dc4fc66e07f7c803f46d86f18d29b996f46ca7f79d166c16a0038a3b2b6a9",
+    "tables/T3b_captures_per_class.csv": "3196fbb4511c21f4219b3fdebc1cc948f54c84f886b1580f25f1c4cc955b38a9",
+    "tables/T4_per_group_S4R_vs_S4G.csv": "10f4b99a5aa9e600477a16cd1aea5517fc798a4364fc01f0321be0a4453e96bd",
+    "tables/T4b_capture_level_test_S4R_vs_S4G.csv": "460b9dc9ae9e6701eebf354de7fea9d3812ca187a1445a6ba114273ffb07b553",
+    "tables/T5_rank_probabilities.csv": "51ec91bba337b0c6b448b7605cb14bee4f93f8ac1377669ca8b3e5fd11e9aa20",
+    "tables/T5b_kendall_tau.csv": "4c4953c17130422288d6992171f08995bc6ae6741c3790ad7c11613ce10379cd",
+    "tables/T6_decomposition_by_seed.csv": "33efbf902750f39fbf70ce211ba844d58fc83f7b6737dbc1fc069146e7699e75",
+    "tables/T6b_decomposition_mean_sd.csv": "29072241720a06ce37fc4439fb475b70ab368e7a6bf6fc07cc14cf1a61255973",
+    "tables/T7_per_class_recall.csv": "fefd29ca3148001832691cc2b354d5aa8a4fb02774089c29966196a4b165160a",
+    "tables/T8_per_attack_recall_detection.csv": "96978923f7e02d041d013559b3f2798fc7b0c679b11a1810ef481bd6c907abe9",
+    "tables/T9_nineteen_class_catboost.csv": "c5351877a6128fc0aedb61c62c11514cdc76f64939975b187173c103a624b05d",
+    "tables/T10_ablations.csv": "05e8421b5f8bad25e006d80813fab5df77522f3d03b6ac583ed015106dc6cb22",
+    "tables/T11_cap_sensitivity.csv": "81872d5524093bdb1590f08647a6e0db0e54d2be9b50bf7d58a56003e2b4f815",
+    "figures/Fig1_macroF1_by_split.png": "5c01bdbf658ca9ae3f57399272e7e8fa7afabd1ce1be905fa78e02fc071b4289",
+    "figures/Fig1_macroF1_by_split.pdf": "89752c72fb07ff6bfcc472ce65ccf9a9d7a7e72db1207598e7d098a60d915ae5",
+    "figures/Fig2_gap_S1S3_and_grouped_control.png": "90b202845f7b70eed1afcff0360356bcf9c07350394972797b4d052a2a0f32b4",
+    "figures/Fig2_gap_S1S3_and_grouped_control.pdf": "b39fc5d3b7f28d151d3d48fccccb24be1ce76c51390f454c6c55549de6354391",
+    "figures/Fig3_decomposition.png": "84ed44bfa26905df473915ab2d55854fcd35442dd848a2413079b05669ee1be8",
+    "figures/Fig3_decomposition.pdf": "3836088fe968742e12c92bd10e954a9f14ad66ee56e432f887aa22284164985b",
+    "figures/Fig4_per_class_recall_S1_S3.png": "5a5cf7d91a0042c22b05151bfe977fbd52f5da328d3644d44902b295c1bf5da1",
+    "figures/Fig4_per_class_recall_S1_S3.pdf": "494c28b46d9391f429783a9d14bbeaf601612361533a3098233571c300ad0c53",
+    "figures/Fig5_confusion_S3.png": "ea1aad9fbd9f407bc6c2cfac3d1a02d98a1bcff99d116d66aea08fadbe4e02c0",
+    "figures/Fig5_confusion_S3.pdf": "b3b2754e7576b9b4ed6d5a3661566dde0a070c14c8aafe475e8349ba5146b7ac",
+    "figures/Fig6_per_capture_S4R_vs_S4G.png": "9fa9c84e011895a61a3a094c023f31bbe4ba11dbf154a6770589c966f25b735a",
+    "figures/Fig6_per_capture_S4R_vs_S4G.pdf": "ab37de87662956c04f1aa4eaf032c776b3cfb5c3c88454ea108fc8afc25fa887",
+    "figures/Fig7_window_ablation_TCN.png": "d44babf0aa4db69986cc61270269a7cd2111c052fd07d5e5f737ed91e915011e",
+    "figures/Fig7_window_ablation_TCN.pdf": "7b0ed6250933d85cf8244bfadedb27768714e1e3549e9eaada37059b0d5e1f2d",
+    "figures/Fig8_cap_sensitivity.png": "1cbb7148c389faf78ab79fc47faabf634a1cd911986e0e7de09906d5845083f0",
+    "figures/Fig8_cap_sensitivity.pdf": "72a80af19d95d6fc13c18a9bcf71ab1888cc1a9d35de11022f4497a356735226",
+    "figures/Fig9_IAT_by_capture.png": "31d50df48abf25f47cf525d260f9be90acc510f210c4a86569afce5db07531e7",
+    "figures/Fig9_IAT_by_capture.pdf": "2d1697d0f6d50aaf2d997a75c51151ca735cfce5cc57198a5068b7ba07e1add9"
+  }
+}

@@ -1,0 +1,10 @@
+level,classes,attacks,partitions,groups,rows,captures
+cap20k,Recon / Spoofing,ARP_Spoofing / Recon-Ping_Sweep,test / train,5,28,3
+cap20k,Recon / Spoofing,ARP_Spoofing / Recon-Ping_Sweep,train,11,69,2
+cap5k,Recon / Spoofing,ARP_Spoofing / Recon-Ping_Sweep,test / train,3,15,3
+cap5k,Recon / Spoofing,ARP_Spoofing / Recon-Ping_Sweep,train,7,38,2
+full,DDoS / DoS,TCP_IP-DDoS-ICMP / TCP_IP-DoS-ICMP,test / train,2,4,2
+full,DDoS / DoS,TCP_IP-DDoS-SYN / TCP_IP-DoS-SYN,train,1,2,2
+full,Recon / Spoofing,ARP_Spoofing / Recon-Ping_Sweep,test / train,5,28,3
+full,Recon / Spoofing,ARP_Spoofing / Recon-Ping_Sweep,train,11,69,2
+full,Recon / Spoofing,ARP_Spoofing / Recon-Port_Scan,train,1,2,2
